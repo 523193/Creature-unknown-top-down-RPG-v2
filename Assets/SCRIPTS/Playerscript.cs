@@ -3,6 +3,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
+
 public class Playerscript : MonoBehaviour
 {
     // Input Actions
@@ -54,8 +55,9 @@ public class Playerscript : MonoBehaviour
         // Add HelperScript
         helper = gameObject.AddComponent<HelperScript>();
 
-        text.text = "Press any key to start!" +
-            ":The objective of the game is to collect all the gems:)";
+        text.text = "Press enter to start!" +
+            ": collect all the gems" +
+            "you have 4minutes goodluck:)";
         Manager.startText = true;
        
         text.enabled = true;
@@ -80,6 +82,10 @@ public class Playerscript : MonoBehaviour
                 HandleHelper();
                 Shoot();
             }
+            
+            {
+           
+            }   
     }
 
 
