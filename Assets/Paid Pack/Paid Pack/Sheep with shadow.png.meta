@@ -1,0 +1,1911 @@
+fileFormatVersion: 2
+guid: 6e0f26c5f60217d48a5e51cefd9f45a4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3040685965001023113
+    second: Sheep with shadow_0
+  - first:
+      213: 8854361535776433018
+    second: Sheep with shadow_1
+  - first:
+      213: 7527615147829836508
+    second: Sheep with shadow_2
+  - first:
+      213: -7104819004805673159
+    second: Sheep with shadow_3
+  - first:
+      213: -2948866981412898612
+    second: Sheep with shadow_4
+  - first:
+      213: 1732255596210496479
+    second: Sheep with shadow_5
+  - first:
+      213: 5075580357051782337
+    second: Sheep with shadow_6
+  - first:
+      213: -2545450887269356649
+    second: Sheep with shadow_7
+  - first:
+      213: 4465007428951560664
+    second: Sheep with shadow_8
+  - first:
+      213: -2637230649247288636
+    second: Sheep with shadow_9
+  - first:
+      213: -5825653819405498935
+    second: Sheep with shadow_10
+  - first:
+      213: -6641967880490896333
+    second: Sheep with shadow_11
+  - first:
+      213: -5602982764691581657
+    second: Sheep with shadow_12
+  - first:
+      213: 7704586351947660260
+    second: Sheep with shadow_13
+  - first:
+      213: -2383717662273419412
+    second: Sheep with shadow_14
+  - first:
+      213: -4345102481141189888
+    second: Sheep with shadow_15
+  - first:
+      213: 7964607616651897158
+    second: Sheep with shadow_16
+  - first:
+      213: 3316128456210571861
+    second: Sheep with shadow_17
+  - first:
+      213: -2147752029510062483
+    second: Sheep with shadow_18
+  - first:
+      213: -7600010719607596950
+    second: Sheep with shadow_19
+  - first:
+      213: -3800459288493764264
+    second: Sheep with shadow_20
+  - first:
+      213: -6537520036179566571
+    second: Sheep with shadow_21
+  - first:
+      213: 6242171745991595928
+    second: Sheep with shadow_22
+  - first:
+      213: 2005440036364311869
+    second: Sheep with shadow_23
+  - first:
+      213: -8056293808829844400
+    second: Sheep with shadow_24
+  - first:
+      213: -3606039108752385273
+    second: Sheep with shadow_25
+  - first:
+      213: -3996008896653876673
+    second: Sheep with shadow_26
+  - first:
+      213: 7365859671388579031
+    second: Sheep with shadow_27
+  - first:
+      213: 3264659621226089431
+    second: Sheep with shadow_28
+  - first:
+      213: -7796264212913855414
+    second: Sheep with shadow_29
+  - first:
+      213: -373645818182965135
+    second: Sheep with shadow_30
+  - first:
+      213: -3657559809145783838
+    second: Sheep with shadow_31
+  - first:
+      213: 4114798127255048377
+    second: Sheep with shadow_32
+  - first:
+      213: -8869664454161843556
+    second: Sheep with shadow_33
+  - first:
+      213: -5542336287388256135
+    second: Sheep with shadow_34
+  - first:
+      213: -3256095879244707822
+    second: Sheep with shadow_35
+  - first:
+      213: -1304320770812699282
+    second: Sheep with shadow_36
+  - first:
+      213: -3780739097082248120
+    second: Sheep with shadow_37
+  - first:
+      213: -3132070058152126402
+    second: Sheep with shadow_38
+  - first:
+      213: 585766153527759462
+    second: Sheep with shadow_39
+  - first:
+      213: 8661456631549906839
+    second: Sheep with shadow_40
+  - first:
+      213: 3567158628298486947
+    second: Sheep with shadow_41
+  - first:
+      213: 984615680380461065
+    second: Sheep with shadow_42
+  - first:
+      213: 9100237090651414092
+    second: Sheep with shadow_43
+  - first:
+      213: -2706998127333056614
+    second: Sheep with shadow_44
+  - first:
+      213: 3911465794834966609
+    second: Sheep with shadow_45
+  - first:
+      213: 5142909685510841033
+    second: Sheep with shadow_46
+  - first:
+      213: -8213431708750156042
+    second: Sheep with shadow_47
+  - first:
+      213: -1988133146558350588
+    second: Sheep with shadow_48
+  - first:
+      213: -4189790134079629120
+    second: Sheep with shadow_49
+  - first:
+      213: -7692932479021637282
+    second: Sheep with shadow_50
+  - first:
+      213: 2107308864200901121
+    second: Sheep with shadow_51
+  - first:
+      213: -7778028297085760583
+    second: Sheep with shadow_52
+  - first:
+      213: 457571294557245871
+    second: Sheep with shadow_53
+  - first:
+      213: -5880702390484131973
+    second: Sheep with shadow_54
+  - first:
+      213: 4341676558780883580
+    second: Sheep with shadow_55
+  - first:
+      213: 1567930768134907365
+    second: Sheep with shadow_56
+  - first:
+      213: -890323708006402860
+    second: Sheep with shadow_57
+  - first:
+      213: 7019979138963284936
+    second: Sheep with shadow_58
+  - first:
+      213: 3150127397890997338
+    second: Sheep with shadow_59
+  - first:
+      213: -1403449269484196278
+    second: Sheep with shadow_60
+  - first:
+      213: -7014400321046674671
+    second: Sheep with shadow_61
+  - first:
+      213: 5497752152963491380
+    second: Sheep with shadow_62
+  - first:
+      213: -1299944125240979812
+    second: Sheep with shadow_63
+  - first:
+      213: -3945482829397511323
+    second: Sheep with shadow_64
+  - first:
+      213: 1937119991784465365
+    second: Sheep with shadow_65
+  - first:
+      213: -8349354526680956995
+    second: Sheep with shadow_66
+  - first:
+      213: 8768509173317719192
+    second: Sheep with shadow_67
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sheep with shadow_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 366
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 771299e99305dc5d0800000000000000
+      internalID: -3040685965001023113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 366
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7326d487e201ea70800000000000000
+      internalID: 8854361535776433018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 366
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda3f3c0816777860800000000000000
+      internalID: 7527615147829836508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 366
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93f0d1112cc966d90800000000000000
+      internalID: -7104819004805673159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 366
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc8710baa158317d0800000000000000
+      internalID: -2948866981412898612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 366
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd32f4079453a0810800000000000000
+      internalID: 1732255596210496479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 366
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c495037175107640800000000000000
+      internalID: 5075580357051782337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 366
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b6b1787edbcacd0800000000000000
+      internalID: -2545450887269356649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_8
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 366
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d1532a9994e6fd30800000000000000
+      internalID: 4465007428951560664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_9
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 366
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c2b7d872bca66bd0800000000000000
+      internalID: -2637230649247288636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_10
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 366
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c500f587be172fa0800000000000000
+      internalID: -5825653819405498935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_11
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 366
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33439c1476df2d3a0800000000000000
+      internalID: -6641967880490896333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_12
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 366
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7251ce38cd43e32b0800000000000000
+      internalID: -5602982764691581657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_13
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 366
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ebb92967703cea60800000000000000
+      internalID: 7704586351947660260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_14
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 366
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c674e576a655beed0800000000000000
+      internalID: -2383717662273419412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 336
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00339e2905813b3c0800000000000000
+      internalID: -4345102481141189888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_16
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 336
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64928e5dd68f78e60800000000000000
+      internalID: 7964607616651897158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_17
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 336
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 552eef5e241450e20800000000000000
+      internalID: 3316128456210571861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_18
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 336
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ead6f88e6a132e0800000000000000
+      internalID: -2147752029510062483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_19
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 336
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a68d0a06486578690800000000000000
+      internalID: -7600010719607596950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_20
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 336
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 851defda96e024bc0800000000000000
+      internalID: -3800459288493764264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_21
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 336
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 510a4831a201645a0800000000000000
+      internalID: -6537520036179566571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_22
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 336
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8971fca6126a0a650800000000000000
+      internalID: 6242171745991595928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_23
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 336
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d57d97611c4db10800000000000000
+      internalID: 2005440036364311869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_24
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 336
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 054b486077b423090800000000000000
+      internalID: -8056293808829844400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_25
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 336
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70bd5a44986c4fdc0800000000000000
+      internalID: -3606039108752385273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_26
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 336
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3225ab84135b88c0800000000000000
+      internalID: -3996008896653876673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_27
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 336
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d4ed7a585ac83660800000000000000
+      internalID: 7365859671388579031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_28
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 336
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7db0ebbe0a66e4d20800000000000000
+      internalID: 3264659621226089431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_29
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 336
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a44ed26310b1ec390800000000000000
+      internalID: -7796264212913855414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 302
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 178e467ab1b80daf0800000000000000
+      internalID: -373645818182965135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_31
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 302
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9be1f6bbcbd3dc0800000000000000
+      internalID: -3657559809145783838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_32
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 302
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b0da797813ba1930800000000000000
+      internalID: 4114798127255048377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_33
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 302
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a36c42c2f98e480800000000000000
+      internalID: -8869664454161843556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 272
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 978377cd28aa513b0800000000000000
+      internalID: -5542336287388256135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_35
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 272
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2188103ac0600d2d0800000000000000
+      internalID: -3256095879244707822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_36
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 272
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6d9b866b2f16ede0800000000000000
+      internalID: -1304320770812699282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_37
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 272
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8444bf982dd188bc0800000000000000
+      internalID: -3780739097082248120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_38
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 238
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e38943460e6a884d0800000000000000
+      internalID: -3132070058152126402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_39
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 238
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 662187e863f012800800000000000000
+      internalID: 585766153527759462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_40
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 238
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79fcbf08aeca33870800000000000000
+      internalID: 8661456631549906839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_41
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 238
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a473317fd7118130800000000000000
+      internalID: 3567158628298486947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_42
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 238
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9006b5d9ebe0aad00800000000000000
+      internalID: 984615680380461065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_43
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 238
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e9c183b698a4e70800000000000000
+      internalID: 9100237090651414092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 208
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f5aa4ab8fce6ad0800000000000000
+      internalID: -2706998127333056614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_45
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 208
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 158aa34aa61584630800000000000000
+      internalID: 3911465794834966609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_46
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 208
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c22ac45c194f5740800000000000000
+      internalID: 5142909685510841033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_47
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 208
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe6405a067040e80800000000000000
+      internalID: -8213431708750156042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_48
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 208
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40bb531df6bb864e0800000000000000
+      internalID: -1988133146558350588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_49
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 208
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c85fbe4210ead5c0800000000000000
+      internalID: -4189790134079629120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 174
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e51a9d25ba63d3590800000000000000
+      internalID: -7692932479021637282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_51
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 174
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1020aba3f3aae3d10800000000000000
+      internalID: 2107308864200901121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_52
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 174
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb444b3974ee0490800000000000000
+      internalID: -7778028297085760583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_53
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 174
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa110870bae995600800000000000000
+      internalID: 457571294557245871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_54
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7f1769455c836ea0800000000000000
+      internalID: -5880702390484131973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_55
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 144
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7266c7b3dbb04c30800000000000000
+      internalID: 4341676558780883580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_56
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 144
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e52613f9b862c510800000000000000
+      internalID: 1567930768134907365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_57
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 144
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d47b210e4fe4a3f0800000000000000
+      internalID: -890323708006402860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_58
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 110
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c32f8c55d9fb6160800000000000000
+      internalID: 7019979138963284936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_59
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 110
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5cb484ad2087bb20800000000000000
+      internalID: 3150127397890997338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_60
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 110
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4eec104352f58ce0800000000000000
+      internalID: -1403449269484196278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_61
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 110
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11380a76218d7ae90800000000000000
+      internalID: -7014400321046674671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_62
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 436278c6470fb4c40800000000000000
+      internalID: 5497752152963491380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_63
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 80
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ec72b94bba5fde0800000000000000
+      internalID: -1299944125240979812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_64
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 80
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 563bb5e4544de39c0800000000000000
+      internalID: -3945482829397511323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_65
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 80
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3ee958e5802ea10800000000000000
+      internalID: 1937119991784465365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_66
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 46
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbfb1657b42212c80800000000000000
+      internalID: -8349354526680956995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sheep with shadow_67
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 16
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8945b55b2a000b970800000000000000
+      internalID: 8768509173317719192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sheep with shadow_0: -3040685965001023113
+      Sheep with shadow_1: 8854361535776433018
+      Sheep with shadow_10: -5825653819405498935
+      Sheep with shadow_11: -6641967880490896333
+      Sheep with shadow_12: -5602982764691581657
+      Sheep with shadow_13: 7704586351947660260
+      Sheep with shadow_14: -2383717662273419412
+      Sheep with shadow_15: -4345102481141189888
+      Sheep with shadow_16: 7964607616651897158
+      Sheep with shadow_17: 3316128456210571861
+      Sheep with shadow_18: -2147752029510062483
+      Sheep with shadow_19: -7600010719607596950
+      Sheep with shadow_2: 7527615147829836508
+      Sheep with shadow_20: -3800459288493764264
+      Sheep with shadow_21: -6537520036179566571
+      Sheep with shadow_22: 6242171745991595928
+      Sheep with shadow_23: 2005440036364311869
+      Sheep with shadow_24: -8056293808829844400
+      Sheep with shadow_25: -3606039108752385273
+      Sheep with shadow_26: -3996008896653876673
+      Sheep with shadow_27: 7365859671388579031
+      Sheep with shadow_28: 3264659621226089431
+      Sheep with shadow_29: -7796264212913855414
+      Sheep with shadow_3: -7104819004805673159
+      Sheep with shadow_30: -373645818182965135
+      Sheep with shadow_31: -3657559809145783838
+      Sheep with shadow_32: 4114798127255048377
+      Sheep with shadow_33: -8869664454161843556
+      Sheep with shadow_34: -5542336287388256135
+      Sheep with shadow_35: -3256095879244707822
+      Sheep with shadow_36: -1304320770812699282
+      Sheep with shadow_37: -3780739097082248120
+      Sheep with shadow_38: -3132070058152126402
+      Sheep with shadow_39: 585766153527759462
+      Sheep with shadow_4: -2948866981412898612
+      Sheep with shadow_40: 8661456631549906839
+      Sheep with shadow_41: 3567158628298486947
+      Sheep with shadow_42: 984615680380461065
+      Sheep with shadow_43: 9100237090651414092
+      Sheep with shadow_44: -2706998127333056614
+      Sheep with shadow_45: 3911465794834966609
+      Sheep with shadow_46: 5142909685510841033
+      Sheep with shadow_47: -8213431708750156042
+      Sheep with shadow_48: -1988133146558350588
+      Sheep with shadow_49: -4189790134079629120
+      Sheep with shadow_5: 1732255596210496479
+      Sheep with shadow_50: -7692932479021637282
+      Sheep with shadow_51: 2107308864200901121
+      Sheep with shadow_52: -7778028297085760583
+      Sheep with shadow_53: 457571294557245871
+      Sheep with shadow_54: -5880702390484131973
+      Sheep with shadow_55: 4341676558780883580
+      Sheep with shadow_56: 1567930768134907365
+      Sheep with shadow_57: -890323708006402860
+      Sheep with shadow_58: 7019979138963284936
+      Sheep with shadow_59: 3150127397890997338
+      Sheep with shadow_6: 5075580357051782337
+      Sheep with shadow_60: -1403449269484196278
+      Sheep with shadow_61: -7014400321046674671
+      Sheep with shadow_62: 5497752152963491380
+      Sheep with shadow_63: -1299944125240979812
+      Sheep with shadow_64: -3945482829397511323
+      Sheep with shadow_65: 1937119991784465365
+      Sheep with shadow_66: -8349354526680956995
+      Sheep with shadow_67: 8768509173317719192
+      Sheep with shadow_7: -2545450887269356649
+      Sheep with shadow_8: 4465007428951560664
+      Sheep with shadow_9: -2637230649247288636
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
