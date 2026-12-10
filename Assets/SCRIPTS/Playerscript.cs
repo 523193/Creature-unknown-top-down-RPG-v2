@@ -55,9 +55,9 @@ public class Playerscript : MonoBehaviour
         // Add HelperScript
         helper = gameObject.AddComponent<HelperScript>();
 
-        text.text = "Press enter to start!" +
-            ": collect all the gems" +
-            "you have 4minutes goodluck:)";
+        text.text = "Press enter to start!\n" +
+            "Collect all the gems\n" +
+            "You have 4 minutes\nGoodluck:)";
         Manager.startText = true;
        
         text.enabled = true;
@@ -66,26 +66,23 @@ public class Playerscript : MonoBehaviour
 
     void Update()
     {
-            if (Manager.startText == true)
+        if (Manager.startText == true)
+        {
+            if (Keyboard.current != null && Keyboard.current.enterKey.wasPressedThisFrame)
             {
-                if (Keyboard.current != null && Keyboard.current.enterKey.wasPressedThisFrame)
-                {
-                    text.enabled = false;
-                    Manager.startText = false;
-                }
+                text.enabled = false;
+                Manager.startText = false;
+                rb.linearVelocity = Vector2.zero;
             }
-            else
-            {
-                CheckGround();
-                Move();
-                HandleAnimations();
-                HandleHelper();
-                Shoot();
-            }
-            
-            {
-           
-            }   
+        }
+        else
+        {
+            CheckGround();
+            Move();
+            HandleAnimations();
+            HandleHelper();
+            Shoot();
+        }
     }
 
 

@@ -35,6 +35,7 @@ public class Enemyv2 : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Player"))
         {
+            Manager.score += 1;
             Destroy(gameObject);
         }
 
